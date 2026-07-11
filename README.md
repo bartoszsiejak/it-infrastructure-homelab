@@ -27,3 +27,13 @@ The lab consists of dedicated hardware running Proxmox VE and Hyper-V, allowing 
 | [Windows Server 2022](./03-windowsserver2022/README.md) | Windows Server 2022 Configuration Running AD DS, DNS, DHCP, and File Services |
 | [Hyper-V](./04-hyperv/README.md) | Hyper-V running on my personal laptop |
 | [Ubuntu Server](./05-ubuntu/README.md) | Proxmox Ubuntu LXC Container Joined to Active Directory |
+| [Troubleshooting](./06-troubleshooting-scenarios/README.md) | Troubleshooting of problems in the homelab setup. |
+
+## Skills Demonstrated
+
+- Built a small-office-style network using Proxmox and Hyper-V
+- Configured Windows Server 2022 as an Active Directory Domain Controller
+- Configured DNS and DHCP services
+- Created OUs, security groups, and Group Policy Objects
+- Configured file shares, NTFS permissions, and mapped drives
+- Joined Windows 11 and Ubuntu systems to the domain
