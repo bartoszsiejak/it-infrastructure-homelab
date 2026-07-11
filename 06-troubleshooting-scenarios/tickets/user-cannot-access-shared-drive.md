@@ -6,17 +6,6 @@
 
 User reports that the `S:` drive is missing after login and they cannot access the shared folder manually.
 
-## Environment
-
-| Item | Details |
-|---|---|
-| Client | Windows 11 domain-joined VM |
-| Server | Windows Server 2022 |
-| Domain | `siejak.local` |
-| User | `anna.kowalska` |
-| Share | `\\WINSERV-01\Shared` |
-| Expected mapped drive | `S:` |
-
 ## Symptoms
 
 - User logs into Windows successfully
