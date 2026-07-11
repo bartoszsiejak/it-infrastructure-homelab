@@ -1,6 +1,6 @@
 # Ubuntu Server
 
-[← Back To Home](../README.md) | [Next: Troubleshooting →](../06-troubleshooting-scenarios/README.md)
+[← Back To Home](../README.md)
 
 ## Overview
 
