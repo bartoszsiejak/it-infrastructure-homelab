@@ -11,7 +11,7 @@ This section describes the configuration of the file server used to provide cent
 ### Storage Pool
 
 * **Name:** storage-pool
-* **Managed by:** WINSER-01
+* **Managed by:** WINSERV-01
 * **Configuration:** 3 × 20 GB virtual disks
 * **Purpose:** Provides the required disk capacity for a parity-based virtual disk.
 

@@ -40,29 +40,29 @@ Brute force attack prevention.
 
 ### OUs structure 
 
-![OU](./screenshots/OUs.png)
+![OUs structure ](./screenshots/OUs.png)
 
 ### GPO placement
 
-![OU](./screenshots/gposplacement.png)
+![GPO placement](./screenshots/gposplacement.png)
 
 ### Security Groups
 
-![OU](./screenshots/SecurityGroups.png)
+![Security Groups](./screenshots/SecurityGroups.png)
 
 ### Folder Redirection
 
-![OU](./screenshots/Folder%20Redirection.png)
+![Folder Redirection](./screenshots/Folder%20Redirection.png)
 
 ### Password Policy
 
-![OU](./screenshots/password.png)
+![Password Policy](./screenshots/password.png)
 
 ### Account Lockout Policy
 
-![OU](./screenshots/lockout.png)
+![Account Lockout Policy](./screenshots/lockout.png)
 
 ### Mapping Drive Policy
 
-![OU](./screenshots/mapping.png)
+![Mapping Drive Policy](./screenshots/mapping.png)
 
