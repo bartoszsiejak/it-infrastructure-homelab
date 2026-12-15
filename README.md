@@ -1,5 +1,7 @@
 # Small Office Lab
 
+PROXMOX|WINDOWS SERVER|HYPER-V|UBUNTU SERVER
+
 ## Overview
 
 This repository documents my home lab environment, which I use to develop hands-on IT support, system administration, networking, and virtualization skills.
