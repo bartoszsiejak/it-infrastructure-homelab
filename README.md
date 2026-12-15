@@ -1,6 +1,6 @@
-# Small Office Lab
+# it-infrastructure-homelab
 
-PROXMOX|WINDOWS SERVER|HYPER-V|UBUNTU SERVER
+Linux | Windows Server | Proxmox VE | Hyper-V | Networking
 
 ## Overview
 
